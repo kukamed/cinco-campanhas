@@ -1,0 +1,227 @@
+/* ==========================================================================
+   Transitolândia · cinco campanhas — peças só desta apresentação
+   (o resto vem de deck.css, fluido.css e quiz.css, o mesmo sistema das
+   apresentações dos totens e dos quizzes)
+   ========================================================================== */
+
+/* cor de cada campanha: posta no style da seção como --cor */
+.slide { --cor: var(--brown); }
+.olho .n { display: inline-grid; place-items: center; min-width: 64px; height: 34px; padding: 0 12px; border-radius: 999px;
+  background: var(--cor); color: #fff; font-weight: 500; letter-spacing: .06em; }
+.escuro .olho .n { color: #fff; }
+
+/* ------------------------------------------------------------ capa */
+.capa5 { display: grid; grid-template-columns: 1fr 900px; gap: 70px; align-items: center; height: 100%; }
+.capa5 h1 { font-size: 132px; color: #FFF6E6; margin: 6px 0 26px; }
+.capa5 .lide { color: #EDE2D0; max-width: 28ch; }
+.capa5 .creditos { margin-top: 40px; font-family: var(--f-mono); font-size: 17px; letter-spacing: .12em; text-transform: uppercase; color: #B8AE9E; line-height: 1.8; }
+.mosaico { display: grid; grid-template-columns: repeat(6, 1fr); gap: 26px 22px; }
+.mosaico button { grid-column: span 2; display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 16px 18px;
+  border-radius: 26px; background: rgba(255, 255, 255, .06); transition: background .2s, transform .2s; position: relative; }
+.mosaico button::after { content: ''; position: absolute; inset: 8px; border-radius: 19px; border: 2px dashed rgba(228, 208, 197, .22); pointer-events: none; }
+.mosaico button:nth-child(4) { grid-column: 2 / span 2; }
+.mosaico button:hover { background: rgba(255, 255, 255, .13); transform: translateY(-4px); }
+.mosaico img { width: 100%; height: 150px; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(0, 0, 0, .45)); }
+.mosaico span { font-family: var(--f-mono); font-size: 15px; letter-spacing: .1em; text-transform: uppercase; color: #D9CDBA; }
+
+/* ------------------------------------------------------------ dois momentos */
+.momentos { display: grid; grid-template-columns: 560px 1fr 340px; gap: 60px; align-items: center; margin-top: 34px; }
+.quadro2 { position: relative; border-radius: 22px; overflow: hidden; box-shadow: 0 24px 50px rgba(40, 50, 67, .28); background: #111; }
+.quadro2 img { width: 100%; display: block; }
+.quadro2 .tag { position: absolute; left: 14px; background: rgba(255, 255, 255, .92); color: var(--ink); font-family: var(--f-mono);
+  font-size: 15px; letter-spacing: .12em; text-transform: uppercase; padding: 6px 12px; border-radius: 999px; }
+.quadro2 .tag.cima { top: 14px; } .quadro2 .tag.baixo { top: calc(50% + 14px); }
+.quadro2::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 4px; margin-top: -2px; background: #0f131b; }
+.momentos .col .cartao p { font-size: 24px; }
+.momentos .totem { width: 340px; border-radius: 30px; padding: 12px; }
+.momentos .totem > img { border-radius: 20px; }
+
+/* ------------------------------------------------------------ o molde dos filmes */
+.molde6 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 30px; margin-top: 30px; }
+.molde6 .cartao { padding: 16px 16px 22px; display: flex; flex-direction: column; gap: 14px; }
+.molde6 .cartao::after { inset: 7px; border-radius: 20px; }
+.molde6 img { width: 100%; height: 222px; object-fit: cover; border-radius: 14px; }
+.molde6 h3 { font-size: 28px; margin: 0 8px; }
+.molde6 p { font-size: 20.5px; line-height: 1.38; margin: -6px 8px 0; color: #3d3a36; }
+
+/* ------------------------------------------------------------ a turma */
+.turma { display: grid; grid-template-columns: repeat(5, 1fr); gap: 34px 26px; margin-top: 40px; }
+.turma figure { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px; }
+.turma .rosto { width: 168px; height: 168px; border-radius: 50%; object-fit: cover; background: #fff;
+  box-shadow: 0 0 0 7px var(--yellow), 0 0 0 10px #c9940a, 0 14px 24px rgba(40, 30, 20, .28); margin-bottom: 14px; }
+.turma h3 { font-size: 30px; margin: 0; }
+.turma p { font-size: 19.5px; line-height: 1.32; color: var(--ink-2); max-width: 17em; }
+.turma .onde { font-family: var(--f-mono); font-size: 13px; letter-spacing: .1em; text-transform: uppercase; color: var(--brown); }
+
+/* ------------------------------------------------------------ as cinco campanhas */
+.cinco { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; margin-top: 40px; }
+.cinco button { text-align: left; display: flex; flex-direction: column; gap: 12px; padding: 22px 22px 26px; border-radius: 26px;
+  background: var(--surface); position: relative; box-shadow: 0 2px 0 rgba(40, 50, 67, .06), 0 18px 40px rgba(40, 50, 67, .10);
+  border-top: 10px solid var(--cor); transition: transform .2s; }
+.cinco button:hover { transform: translateY(-6px); }
+.cinco .num { font-family: var(--f-mono); font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--cor); font-weight: 500; }
+.cinco img { width: 100%; height: 150px; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(40, 30, 20, .25)); margin: 2px 0 4px; }
+.cinco h3 { font-size: 26px; line-height: 1.12; margin: 0; }
+.cinco ul { list-style: none; display: flex; flex-direction: column; gap: 4px; margin-top: 6px; }
+.cinco li { font-size: 19px; line-height: 1.3; color: var(--ink-2); padding-left: 22px; position: relative; }
+.cinco li::before { content: ''; position: absolute; left: 0; top: 10px; width: 12px; height: 7px; border-radius: 4px; background: var(--cor); }
+.cinco .ir { margin-top: auto; padding-top: 10px; font-family: var(--f-mono); font-size: 14px; letter-spacing: .1em; text-transform: uppercase; color: var(--cor); }
+
+/* ------------------------------------------------------------ campanha: a história */
+.historia { display: grid; grid-template-columns: 1fr 700px; gap: 64px; height: 100%; align-items: center; }
+.historia .texto { display: flex; flex-direction: column; gap: 20px; }
+.historia h2 { font-size: 72px; color: var(--ink); }
+.historia .logo-camp { height: 116px; width: auto; align-self: flex-start; filter: drop-shadow(0 8px 10px rgba(40, 30, 20, .25)); margin: -4px 0 -2px -6px; }
+.historia .roteiro { font-size: 21px; padding: 18px 26px; border-left-color: var(--cor); }
+.historia .roteiro .rot { font-size: 14px; margin-bottom: 6px; }
+.historia .conta { font-size: 24px; line-height: 1.45; }
+.decisoes { display: flex; flex-direction: column; gap: 10px; }
+.decisoes .d { display: grid; grid-template-columns: 150px 1fr; gap: 16px; align-items: baseline; font-size: 21px; line-height: 1.3; }
+.decisoes .selo-vd { font-family: var(--f-display); font-weight: 800; font-size: 17px; color: #2a1f00; background: var(--yellow);
+  border-radius: 999px; padding: 4px 12px; text-align: center; white-space: nowrap; align-self: start; }
+.decisoes .d b { color: var(--sig-v); font-weight: 700; }
+.regra-ouro { display: flex; gap: 16px; align-items: center; background: #FFF6DC; border-radius: 18px; padding: 14px 20px; }
+.regra-ouro img { width: 58px; height: 58px; object-fit: contain; flex: none; }
+.regra-ouro p { font-family: var(--f-display); font-weight: 700; font-size: 25px; line-height: 1.25; color: #4a3500; }
+.regra-ouro small { display: block; font-family: var(--f-mono); font-weight: 400; font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--brown); margin-bottom: 2px; }
+.fotos2 { display: flex; flex-direction: column; gap: 24px; }
+.fotos2 figure { display: flex; flex-direction: column; gap: 8px; }
+.fotos2 img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 18px; box-shadow: 0 16px 34px rgba(40, 50, 67, .2); }
+.fotos2 figcaption { font-size: 19px; color: var(--ink-2); line-height: 1.3; padding: 0 4px; }
+
+/* ------------------------------------------------------------ campanha: o filme */
+.sala5 { display: grid; grid-template-columns: 1fr auto; gap: 70px; height: 100%; align-items: center; }
+.sala5 h2 { font-size: 66px; color: #FFF6E6; }
+.sala5 .ficha { font-family: var(--f-mono); font-size: 17px; letter-spacing: .08em; color: #CFC3B0; margin-top: 12px; }
+.sala5 .capitulos { gap: 8px 14px; margin-top: 26px; }
+.sala5 .capitulos button { font-size: 19px; padding: 9px 14px; border-radius: 13px; gap: 12px; line-height: 1.2; }
+.sala5 .capitulos button .t { font-size: 15px; min-width: 44px; }
+.sala5 .capitulos button.vd::after { content: 'Você decide!'; margin-left: auto; flex: none; font-family: var(--f-display); font-weight: 800;
+  font-size: 13px; padding: 2px 9px; border-radius: 999px; background: var(--yellow); color: #2a1f00; }
+.sala5 .capitulos button.vd.agora::after { background: #fff; }
+.sala5 .tocar { margin-top: 22px; font-size: 24px; padding: 13px 26px; }
+.tela { position: relative; height: 884px; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 30px 60px rgba(0, 0, 0, .45), 0 0 0 2px #2c3547; }
+.tela video { height: 100%; width: auto; display: block; }
+.tela .tag { position: absolute; right: 12px; background: rgba(15, 19, 27, .72); color: #F4EADB; font-family: var(--f-mono);
+  font-size: 13px; letter-spacing: .12em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; pointer-events: none; transition: opacity .4s; }
+.tela .tag.cima { top: 12px; } .tela .tag.baixo { bottom: 12px; }
+.tela.tocando .tag { opacity: 0; }
+
+/* ------------------------------------------------------------ campanha: o quiz */
+.quizcamp { display: grid; grid-template-columns: 430px 1fr; gap: 64px; height: 100%; align-items: center; }
+.quizcamp .lado-totem { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.quizcamp .totem { width: 430px; }
+.ouvir { display: inline-flex; gap: 10px; align-items: center; padding: 11px 22px; border-radius: 999px; background: var(--surface);
+  font-family: var(--f-display); font-weight: 800; font-size: 20px; color: var(--ink); box-shadow: 0 8px 18px rgba(40, 50, 67, .16); }
+.ouvir.ligado { background: var(--yellow); color: #2a1f00; }
+.quizcamp h2 { font-size: 64px; }
+.quizcamp .lide { font-size: 25px; max-width: none; margin-top: 14px; color: #3d3a36; }
+.quizcamp .banco { grid-template-columns: 200px 1fr 1fr; gap: 10px 18px; margin-top: 26px; }
+.quizcamp .banco .casa img { width: 58px; height: 58px; object-fit: contain; }
+.quizcamp .banco .casa img.rosto { border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 4px #E8B20E, 0 6px 10px rgba(40, 30, 20, .25); }
+.quizcamp .banco .casa h3 { font-size: 21px; }
+.quizcamp .banco .pg { padding: 11px 18px; }
+.quizcamp .banco .pg p { font-size: 19px; line-height: 1.28; }
+.quizcamp .banco .pg .rs { font-size: 15.5px; }
+.quizcamp .banco .pg .vd { display: inline-block; font-family: var(--f-display); font-weight: 800; font-size: 12px; padding: 1px 8px;
+  border-radius: 999px; background: var(--yellow); color: #2a1f00; margin-right: 6px; vertical-align: 2px; }
+
+/* ------------------------------------------------------------ regras de ouro */
+.ouro5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 22px; margin-top: 40px; }
+.ouro5 .cartao { padding: 26px 24px 30px; display: flex; flex-direction: column; gap: 16px; border-top: 10px solid var(--cor); }
+.ouro5 img { height: 108px; width: 100%; object-fit: contain; filter: drop-shadow(0 8px 10px rgba(40, 30, 20, .22)); }
+.ouro5 q { quotes: '“' '”'; font-family: var(--f-display); font-weight: 700; font-size: 27px; line-height: 1.22; color: var(--ink); }
+.ouro5 .tema { font-family: var(--f-mono); font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: var(--cor); margin-top: auto; }
+.lumi-ouro { position: absolute; right: 120px; top: 70px; width: 170px; filter: drop-shadow(0 14px 16px rgba(40, 30, 20, .3)); }
+
+/* ------------------------------------------------------------ números */
+.numeros.cinco-n { grid-template-columns: repeat(5, 1fr); gap: 22px; }
+.numeros.cinco-n .v { font-size: 80px; }
+
+/* ------------------------------------------------------------ encerramento */
+.fim { display: grid; grid-template-columns: 1fr 520px; gap: 60px; align-items: center; height: 100%; }
+.fim h1 { color: #FFF6E6; font-size: 140px; }
+.fim .lide { color: #EDE2D0; max-width: 30ch; margin-top: 24px; }
+.fim img.lumi { width: 460px; filter: drop-shadow(0 30px 30px rgba(0, 0, 0, .5)); }
+.fim .logos { display: flex; gap: 18px; margin-top: 46px; }
+.fim .logos img { height: 74px; width: auto; filter: drop-shadow(0 6px 8px rgba(0, 0, 0, .4)); }
+
+/* ============================================================== MODO FLUIDO (celular) */
+body.fluido .capa5, body.fluido .historia, body.fluido .sala5, body.fluido .quizcamp, body.fluido .fim, body.fluido .momentos {
+  display: flex; flex-direction: column; align-items: stretch; gap: 24px !important; height: auto; }
+body.fluido .capa5 h1 { font-size: clamp(46px, 13vw, 80px); margin: 4px 0 14px; }
+body.fluido .capa5 .creditos { font-size: 10px; margin-top: 18px; }
+body.fluido .mosaico { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+body.fluido .mosaico button, body.fluido .mosaico button:nth-child(4) { grid-column: auto; padding: 12px 8px 10px; border-radius: 16px; }
+body.fluido .mosaico button:last-child { grid-column: 1 / -1; }
+body.fluido .mosaico img { height: 70px; }
+body.fluido .mosaico span { font-size: 9px; }
+body.fluido .momentos { margin-top: 20px; }
+body.fluido .quadro2 .tag { font-size: 9px; padding: 3px 8px; left: 8px; }
+body.fluido .quadro2 .tag.cima { top: 8px; } body.fluido .quadro2 .tag.baixo { top: calc(50% + 8px); }
+body.fluido .momentos .col .cartao p { font-size: 15.5px; }
+body.fluido .momentos .totem { width: min(60vw, 260px); }
+body.fluido .molde6 { grid-template-columns: 1fr 1fr; gap: 14px 12px; margin-top: 20px; }
+body.fluido .molde6 .cartao { padding: 8px 8px 14px !important; gap: 8px; }
+body.fluido .molde6 img { height: auto; aspect-ratio: 16 / 9; border-radius: 10px; }
+body.fluido .molde6 h3 { font-size: 16px; margin: 0 4px; }
+body.fluido .molde6 p { font-size: 13px; margin: -4px 4px 0; }
+body.fluido .turma { grid-template-columns: 1fr 1fr; gap: 22px 12px; margin-top: 22px; }
+body.fluido .turma .rosto { width: 92px; height: 92px; box-shadow: 0 0 0 4px var(--yellow), 0 0 0 6px #c9940a, 0 8px 14px rgba(40, 30, 20, .28); margin-bottom: 8px; }
+body.fluido .turma h3 { font-size: 18px; }
+body.fluido .turma p { font-size: 13.5px; }
+body.fluido .turma .onde { font-size: 9px; }
+body.fluido .cinco { grid-template-columns: 1fr; gap: 14px; margin-top: 22px; }
+body.fluido .cinco button { display: grid; grid-template-columns: 110px 1fr; gap: 4px 14px; padding: 14px 16px 16px; border-radius: 18px; border-top-width: 7px; }
+body.fluido .cinco img { grid-row: 1 / span 4; height: 70px; align-self: center; }
+body.fluido .cinco .num { font-size: 10px; }
+body.fluido .cinco h3 { font-size: 17px; }
+body.fluido .cinco li { font-size: 13.5px; padding-left: 16px; }
+body.fluido .cinco li::before { top: 7px; width: 9px; height: 5px; }
+body.fluido .cinco .ir { font-size: 10px; padding-top: 4px; }
+body.fluido .historia h2 { font-size: clamp(32px, 8.5vw, 52px) !important; }
+body.fluido .historia .logo-camp { height: 70px; }
+body.fluido .historia .roteiro { font-size: 14.5px; padding: 14px 16px; }
+body.fluido .historia .conta { font-size: 15.5px; }
+body.fluido .decisoes .d { grid-template-columns: 1fr; gap: 4px; font-size: 15px; }
+body.fluido .decisoes .selo-vd { font-size: 11px; justify-self: start; }
+body.fluido .regra-ouro { padding: 12px 14px; gap: 12px; }
+body.fluido .regra-ouro img { width: 40px; height: 40px; }
+body.fluido .regra-ouro p { font-size: 16px; }
+body.fluido .regra-ouro small { font-size: 9px; }
+body.fluido .fotos2 { gap: 14px; }
+body.fluido .fotos2 img { border-radius: 12px; }
+body.fluido .fotos2 figcaption { font-size: 13px; }
+body.fluido .sala5 h2 { color: #FFF6E6; }
+body.fluido .sala5 .ficha { font-size: 11px; }
+body.fluido .sala5 .capitulos button { font-size: 14px; padding: 8px 12px; }
+body.fluido .sala5 .capitulos button .t { font-size: 11px; min-width: 38px; }
+body.fluido .sala5 .capitulos button.vd::after { font-size: 9px; }
+body.fluido .sala5 .tocar { font-size: 17px; padding: 11px 20px; }
+body.fluido .tela { height: auto; width: min(100%, 430px); margin: 0 auto; border-radius: 12px; order: -1; }
+body.fluido .tela video { width: 100%; height: auto; }
+body.fluido .tela .tag { font-size: 9px; padding: 3px 7px; }
+body.fluido .quizcamp .totem { width: min(72vw, 330px); }
+body.fluido .quizcamp h2 { font-size: clamp(28px, 7.4vw, 46px) !important; }
+body.fluido .quizcamp .lide { font-size: 15.5px !important; }
+body.fluido .ouvir { font-size: 15px; padding: 9px 16px; }
+body.fluido .quizcamp .banco { grid-template-columns: 1fr; gap: 8px; margin-top: 18px; }
+body.fluido .quizcamp .banco .casa img { width: 38px; height: 38px; }
+body.fluido .quizcamp .banco .casa h3 { font-size: 16px; }
+body.fluido .quizcamp .banco .pg p { font-size: 14.5px; }
+body.fluido .quizcamp .banco .pg .rs { font-size: 12.5px; }
+body.fluido .ouro5 { grid-template-columns: 1fr; gap: 14px; margin-top: 22px; }
+body.fluido .ouro5 .cartao { display: grid; grid-template-columns: 90px 1fr; gap: 6px 14px; border-top-width: 7px; }
+body.fluido .ouro5 img { grid-row: 1 / span 2; height: 56px; align-self: center; }
+body.fluido .ouro5 q { font-size: 17px; }
+body.fluido .ouro5 .tema { font-size: 10px; }
+body.fluido .lumi-ouro { display: none; }
+body.fluido .numeros.cinco-n { grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 22px; }
+body.fluido .numeros.cinco-n .cartao:last-child { grid-column: 1 / -1; }
+body.fluido .numeros.cinco-n .v { font-size: 42px; }
+body.fluido .numeros.cinco-n .v small { font-size: 20px; }
+body.fluido .numeros.cinco-n p { font-size: 13.5px; }
+body.fluido .fim h1 { font-size: clamp(56px, 16vw, 96px); }
+body.fluido .fim img.lumi { width: min(60vw, 260px); margin: 0 auto; }
+body.fluido .fim .logos { flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+body.fluido .fim .logos img { height: 40px; }
